@@ -1,122 +1,124 @@
 {
   "topics": [
     {
-      "topic": "ベーシックインカム",
-      "category": "経済",
+      "topic": "自動運転",
+      "category": "技術",
       "articles": [
         {
-          "title": "ベーシック・インカム…現金給付 最低限の生活保障",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTEI1ck5OZVN5MWludUFkSllCbndVckIyX0FvSnhCVnNpTzFsSnRSeEdDcVpreURLX1FKVmI0dFdLOFJEUkd3UFlPQlBVVmUycDBOaTRWc0YxaGtwUmNWMlY3OWVtSHRVSm11ck5IY2FHX1ZLbkNFdEo4RDNzd25uTzE0aXVyX01Fa1E5M19pempqaGItdUE?oc=5",
-          "source": "読売新聞",
+          "title": "自動運転事故で報告義務 「レベル4」、事業者に（共同通信）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mcmFDVnM4MVRSenRxQnpSYXVfRkE2U0lCNHpzNW9NMndQcWFaVC1lT0lRWkZxS0FlVi1rcjJEeUhQamdkTmlCUzVxMndWWDh1VTFWX09QaXFkQWdSdndST0pNQVVsZUsxQkRKeDl1SjRBRUdwdmJKREh5Smg3VUE?oc=5",
+          "source": "Yahoo!ニュース",
           "date": "Thu, 03 Dec 2026 08:00:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "芸術家向けベーシックインカムは何を変えたのか。アイルランドの3年間の成果と恒久化後の課題",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSk93Z3BmRElHa0RyRTQ3TEhrZjlqcm0xR0NDa1hXY1F3SlhNUElqa2kydUhtZE1fa3gtWS1GQk1UMjVCR3RKQTFrZUR6THJQMTZiVUlhcGhjX1dycEJLZjB5WjFEYkkyMVQybUVmd2t3cmVoTTVheFJDT1p5ejA?oc=5",
-          "source": "Yahoo!ニュース",
-          "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "title": "自動運転事故で報告義務 「レベル４」、事業者に",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiYUN0MzZYckFYX3MxUGh3dENkSmR5aklkbkEyc2l5Zm1ReGc3UTlmYzFzc3pEdnJSRWx1TXhZZXhhTk9OenpwUl9CeU02QQ?oc=5",
+          "source": "静岡新聞DIGITAL",
+          "date": "Thu, 03 Dec 2026 10:15:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "楊口郡、再挑戦でベーシックインカム事業に選定…住民に月15万ウォン",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1QtRWswWDNfbmVKd2Q0MFVXTEZ2dXJ3OUFzRlZRcThyX1BFODQ1b0VTX3RlWUZiS1E0OWpBT285Sl8waTJQOHJXUkxXTmo3NTlYZWkzZFl2V0x5ekR3U19xWHdkYm5JQkt5WDQ2TWJya1RNcnRkemVMR0VxMmJlb0VoSXRXYkVyb0tZLVZB?oc=5",
-          "source": "조선일보",
-          "date": "Thu, 03 Dec 2026 07:48:00 GMT",
+          "title": "自動運転事故で報告義務",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ek1haXRSZkFTaHVfRlZrY2NLc29ocy1ZRklvTXRacE8xcm10SVRjYS1VbWE5VUxXeWV6MmN2VllrNEZfNmhWNkVDM1NJU29ZNzZmSFVUNWwxcWI4NnRSN044NG40Zw?oc=5",
+          "source": "デーリー東北",
+          "date": "Thu, 03 Dec 2026 10:15:54 GMT",
           "angle": "その他の話題"
         }
       ],
-      "count": 16
+      "count": 54
     },
     {
-      "topic": "顔認証技術",
-      "category": "技術",
+      "topic": "定年延長",
+      "category": "仕事",
       "articles": [
         {
-          "title": "アップル、iOS 27.3ベータ3を開発者向けに配信 HomePod mini 2にSiri AI、iPhone Duoに顔認証のオンボーディング追加",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HQmJ2cWZfdnlxbkc0STkybHRBNVdwVWZWcGF3b1h3cno0VDVXaE9Qa3dmQUlmMElNbEp0a092bUZ3VjJYVXViQkMya0o4TXJjcTdvNXlCMGVCRFBHSW5HNl9CS0FmSzM4UFNFclFIT3hNNkdr?oc=5",
+          "title": "韓国の定年延長、世代間対立と考えるべきなのか【寄稿】（ハンギョレ新聞）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zSVktRGVPQ2Q3cGN4ZjNqdDQtbkIzUmc2VFlJVkg4Z3JGV3JoVnMwZ1pjcFZYUVRCMVZhbldJa0hrRWVxc2taa2s5ZkRnZVhzMjBuanE1ZUV0RGlkSkJIaXRlTlZUM1FsdGhwemZRZVlQV3VkTHBWNTBpVGxJY28?oc=5",
+          "source": "Yahoo!ニュース",
+          "date": "Thu, 10 Dec 2026 05:23:22 GMT",
+          "angle": "その他の話題"
+        },
+        {
+          "title": "韓国経済6団体「65歳定年延長なら若者の雇用の扉閉じる」…立法中断を要求",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12QmVlVHRLZkZGYlU1VUtUcHpzMVczYk1JdWhZQUl2U2RaV1FSaDNuaGd1QUE5elFUUkVvdnVZMGVUNldpeEVjcVk0Q1pRTzRHcVRQbXFXeXIzTnFoUUNCNE9HbEI1TGxmVXJsaHFmeTZNSGI3?oc=5",
           "source": "BigGo ファイナンス",
-          "date": "Tue, 01 Dec 2026 18:15:00 GMT",
+          "date": "Mon, 14 Dec 2026 07:25:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "大阪の自動運転バス、車内画像「第三者に提供」も",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRTGxXa1gxWllyb293N0xEWlVjdXp6SUwzZ2xkSlZTNFpUTktDRW9PaHJmNTNSQnoxeEtJcFRDZTk3UjZiS3ZERw?oc=5",
-          "source": "自動運転ラボ",
-          "date": "Fri, 27 Nov 2026 06:01:46 GMT",
-          "angle": "その他の話題"
-        },
-        {
-          "title": "iOS 27.2アップデートにより、プライバシーを完全に保護しながら、簡単な自撮り写真による年齢確認が可能になりました。",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb1VxZTdKZGJ4Z0tBUUdNSGNsZDQ1VTVKeEpTRjRwYU55TzVJam9Jb0JucVVUeUFDTzI2RUczWWtfRjlkdlRJSGpzVlhDaGFSVnRlcEtnUlplamxNWVhGTE9xTjFsS2hlcmZSUllqMTJIclFQdjQ2NzNGbm1MSS1jU05DeVIxZjVLTzdqMUx2SEN6NWNISkx0YVgyeTUxcGVENXY2UDY4UnRwYmFSczhCLUdPQm9kanJESk1lS1VkN1pjS2podGVkZzFTR0V0VG9HTHkxOTY5RUVaQzhMbE9Tb0ZjTTk3dzZJRmk0?oc=5",
-          "source": "آي-فون إسلام",
-          "date": "Thu, 03 Dec 2026 12:49:19 GMT",
+          "title": "【毎経フォーラム】民主党、65歳定年延長法が最善なのか",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySGtGZDlwRU5qNXE5eVdzZ2xnRzcyWjdUNGthTlh1RGJwU1JLdUtrbTA2SVhvNE5uN1pSLXVPZWNLOUxaTjR5WS1CSENHRUI5d2RkNldB?oc=5",
+          "source": "매일경제",
+          "date": "Sun, 06 Dec 2026 08:21:57 GMT",
           "angle": "その他の話題"
         }
       ],
-      "count": 7
+      "count": 46
     },
     {
-      "topic": "選択的夫婦別姓",
+      "topic": "移民と共生",
       "category": "社会",
       "articles": [
         {
-          "title": "経団連がなぜ選択的夫婦別姓を求めるのか 背景にある企業の危機感",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFMmdOT2stTDB1bDY2aWlMZnRBcUlMQmJBbWo0MjFaaE5UZ0pmcnVsSFR1LWlVZEtXampJMGtKMFhma1hyZTBzajc0RV9CdXlBV1JQX29wc19CR04xTVJib2ZBU3M1djQ?oc=5",
-          "source": "朝日新聞",
-          "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "title": "岐路に立つ外国人共生 後れる支援、高市政権下で進む受け入れ厳格化",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzV29hRDRVOHFWNHN2MklVNjVUaVRuZnJpOUtIc1VXY1d0M3ZJMVBQSWtHRUptSW1lTDdTNGNIVGhqZkE2Z3NXcGd5M3RwM183SHY1VnRUelZXVlNMWTVlMzN5ZV9ROHFWQnV0RQ?oc=5",
+          "source": "日本経済新聞",
+          "date": "Thu, 10 Dec 2026 20:00:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "旧姓法制化は「企業に負担」 選択別姓実現を求め集会",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00RzI1Y2hQQzlKQXJHMDVONU1UNGlFTzc1aUtNeXFhamVrR3VVamdxN1Z6Yi10NlRvVTNQWTIwSmE0TnRnRG8yUmpwVm5leHVIVzU1dnpEYWNZdw?oc=5",
-          "source": "山陽新聞",
-          "date": "Wed, 02 Dec 2026 21:49:56 GMT",
+          "title": "〈インタビュー〉 外国人住民1000万人と築く多文化共生社会への方途 関西国際大学客員教授 毛受敏浩（「第三文明」12月号から）",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HTmU5bF9mOFUxeHZ3Smh5N05MVUpKdnVVQ0REVWZsS3BQd1lHMVlIOHhpSkU1MG5jVXNpbWFYSE9nWG0xczduTk5hOWhtSk9MeVJMY2VOc1hFZklqYVRjcUVBazRwd2RKeUhYU2ZzZHV2SmNCY1FQcA?oc=5",
+          "source": "聖教新聞",
+          "date": "Sun, 13 Dec 2026 20:04:57 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "〈著者は語る〉「国民の物語」模索を 『「戦後」とは何だったのか 未来を変える日本現代史』 評論家・近現代史研究者 辻田真佐憲（まさのり）さん（42）",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dnRmRWt1eUNjWFVmQTBpRl9tOXRFSnktdEFwS1k2cjAtWmlrU3l4aXVDSVdBbVUwTzhQNElUT2lLNWJyNUVMZFl1WHR3b0d0RUM0?oc=5",
-          "source": "東京新聞",
-          "date": "Sat, 28 Nov 2026 22:00:04 GMT",
+          "title": "多文化共生社会の実現に向けた取り組み",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQThNWjBFME9YNlpLZ1RsdjI3ZHNBRTVFQ2hxaUJfTGNodXBRVllEWWNNY2c2Zmt5TGxNdVdrS2hZalRPU0tNbEwyQzI0YTEyWXJTZjhZZ2hyLXF1VmVycDh6RXBwLTVBM0FhdHdYamFZZzdZWS1IU09Yd01mZkIyZ1dSQ3BkY0FpVUtlSTdDTm9oNkg3VkFwVERHWGRHZkxmU29YckpqVjdzbU9CalRab3daaEg?oc=5",
+          "source": "取手市",
+          "date": "Tue, 01 Dec 2026 08:00:00 GMT",
           "angle": "その他の話題"
         }
       ],
-      "count": 11
+      "count": 38
     },
     {
-      "topic": "ペットとの暮らし",
+      "topic": "ふるさと納税",
       "category": "暮らし",
       "articles": [
         {
-          "title": "責任あるペットの飼育を 動物愛護週間前に岡山駅で啓発活動",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsU0NIWUR3ZWVWck9BVHVHbkl5clZkelZlUnVYS0VENkFmcWVuMTVvYXVhaWQ2WXhqbUdhNGJfdV9sLTh1MzdaVnd2WWV6VXZwVWc?oc=5",
-          "source": "山陽新聞",
-          "date": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "title": "２０２６年１２月３日 東海旅客鉄道株式会社 摂津市制 60 周年を記念し、「鉄道のまち、摂津",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhYkZzaENYcVhyeDJLVUhDZ25xUjlGOWRhTzFCcE1CQkhtNTJWVXZEYzZKWGRvNTJxY3ZJYzZWYzg5UEhzSmE1NS14c0RxWjlpaUxrR2c4ZlBueG1NeFVKQjZ5R2Y2UlJPSlE?oc=5",
+          "source": "ＪＲ東海",
+          "date": "Thu, 03 Dec 2026 08:00:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "【動物虐待】砂浜に埋められたトイプードル、鳴き声で奇跡の救出 飼い主の責任とは？ #エキスパートトピ",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0FsWlZRVVUxM2NndENENmF4TExvcE01YXFjT0FuMDQ0enh1VXgtMFRJR1A0NWhmQm44T2p3NTlHM3Q0QWVyeEVja2ZvSEs0Wjh6TmFOM1cyVTh1QU5UclZnd01rMm1YY1pSelhoUEZlNkVvRzQyNjBuUGR2QVdnUlJjYm5uZFBZ?oc=5",
+          "title": "ふるさと納税の見直しで住民税の特例控除に上限「193万円」2027年1月の寄附から。給与収入1億円を超える人は控除が頭打ちに（LIMO）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvM3RySmxhX0taZUtWNU90OWVuc19WbmJXNzNWa040XzdRRWgtUjZSbmFQTkhTaklONXRENEljZ2JPZXRjcWxYUEltNjZzaHpyRmpkcVVnTDZ5R29iNXJUWVl3QXlzR1VqbEVma0dEaktEeWhzYk9ab0VMQkdEOEU?oc=5",
           "source": "Yahoo!ニュース",
-          "date": "Wed, 02 Dec 2026 23:00:55 GMT",
+          "date": "Sat, 12 Dec 2026 23:27:00 GMT",
           "angle": "その他の話題"
         },
         {
-          "title": "ペットが突然規制対象に？獣医師が解説する外来生物法と飼い主の責任",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3OV9UY1B4b1Y1YjYxWFJrVDRQTG1iZFctZmpGZUZxYmlUdlYzejhGUXhQTW5Gc3RTLXc0LWRWVi0xX29QOFowSUI4YzY0b21ObTRBWG9CZ2xxSTBDWEFn?oc=5",
-          "source": "選挙ドットコム",
-          "date": "Thu, 03 Dec 2026 07:31:45 GMT",
+          "title": "企業版ふるさと納税活用型公民連携事業補助金",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HUG5xQkpjMHhfQW9rS18wNFU5T3k0bGRLWHdETnJRd1VEU3JELXpwenJiVHJKWVdwbVhqd3VlZElGWjNOem5SazF3ZkcwckRlNTlXdXdWOHBEbktkd2JzWDQtVmFIVjY1cnQ0?oc=5",
+          "source": "河内長野市",
+          "date": "Fri, 11 Dec 2026 05:56:09 GMT",
           "angle": "その他の話題"
         }
       ],
-      "count": 14
+      "count": 100
     }
   ],
-  "errors": [],
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "errors": [
+    "再生可能エネルギー: 取得できませんでした (HTTPError)"
+  ],
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "registered_topic_count": 50,
-  "updated_at": "2026-12-07T01:19:38.355654+00:00",
+  "updated_at": "2026-12-14T13:56:04.707474+00:00",
   "notice": "50テーマから週4テーマを自動選出。記事の有無で代替する場合があります。見出しの切り口は推定であり、賛否や著者の背景は判定していません。"
 }
